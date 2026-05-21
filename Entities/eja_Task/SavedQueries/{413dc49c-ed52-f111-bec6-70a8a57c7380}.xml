@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{413dc49c-ed52-f111-bec6-70a8a57c7380}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="eja_name" select="1" icon="1" preview="1">
+        <row name="result" id="eja_taskid">
+          <cell name="eja_projectcode" width="148" />
+          <cell name="eja_name" width="154" />
+          <cell name="eja_numberofdays" width="84" />
+          <cell name="eja_description" width="150" />
+          <cell name="eja_timesheetid" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" output-format="xml-platform" mapping="logical">
+        <entity name="eja_task">
+          <attribute name="eja_name" />
+          <attribute name="eja_taskid" />
+          <attribute name="eja_projectcode" />
+          <attribute name="eja_numberofdays" />
+          <attribute name="eja_description" />
+          <attribute name="eja_timesheetid" />
+          <order attribute="eja_projectcode" descending="true" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Days per Project Code" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

@@ -1,0 +1,58 @@
+function manageApprovalFieldVisibility(executionContext) {
+    var formContext = executionContext.getFormContext();
+
+    var statusCode = formContext.getAttribute("statuscode").getValue();
+    var approvalDueDateAttr = formContext.getAttribute("eja_approvalDueDate");
+    var approvalDueDate = approvalDueDateAttr ? approvalDueDateAttr.getValue() : null;
+
+    var STATUS_NEW            = 1;
+    var STATUS_UNDER_APPROVAL = 786680001;
+    var STATUS_NEED_ACTION    = 786680002;
+    var STATUS_REJECTED       = 786680003;
+    var STATUS_APPROVED       = 2;
+
+    var isApproved   = statusCode === STATUS_APPROVED;
+    var isRejected   = statusCode === STATUS_REJECTED || statusCode === STATUS_NEED_ACTION;
+    var isPending    = statusCode === STATUS_UNDER_APPROVAL;
+
+    var isToday = false;
+    if (approvalDueDate) {
+        var today = new Date();
+        isToday = approvalDueDate.getFullYear() === today.getFullYear() &&
+                  approvalDueDate.getMonth()    === today.getMonth()    &&
+                  approvalDueDate.getDate()     === today.getDate();
+    }
+
+    isToday = true; // for test
+    // Visibility flags
+    var showApprovalFields  = isApproved || (isPending && isToday);
+    var showRejectionFields = isRejected || (isPending && isToday);
+
+    // Apply visibility
+    setVisible(formContext, "eja_approvaldate",    showApprovalFields);
+    setVisible(formContext, "eja_approvedby",      showApprovalFields);
+    setVisible(formContext, "eja_rejectedby",      showRejectionFields);
+    setVisible(formContext, "eja_rejectionreason", showRejectionFields);
+
+    // Apply read-only
+    if (showApprovalFields) {
+        setDisabled(formContext, "eja_approvaldate", true);
+        setDisabled(formContext, "eja_approvedby",   true);
+    }
+    if (showRejectionFields) {
+        setDisabled(formContext, "eja_rejectedby",      true);
+        // Editable only when leader is actively rejecting (Under Approval + today)
+        setDisabled(formContext, "eja_rejectionreason", !(isPending && isToday));
+    }
+}
+
+// Helpers
+function setVisible(formContext, fieldName, visible) {
+    var ctrl = formContext.getControl(fieldName);
+    if (ctrl) ctrl.setVisible(visible);
+}
+
+function setDisabled(formContext, fieldName, disabled) {
+    var ctrl = formContext.getControl(fieldName);
+    if (ctrl) ctrl.setDisabled(disabled);
+}

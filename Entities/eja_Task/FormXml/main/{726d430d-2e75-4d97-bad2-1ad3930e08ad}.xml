@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{726d430d-2e75-4d97-bad2-1ad3930e08ad}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{a1c7a2ff-4d56-45f4-9a7d-c101c8814d9c}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{2c2df054-8e67-44ca-ac4c-dbdec64bdcd1}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{1508938c-a99d-4684-920e-bddfbc14784f}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="eja_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="eja_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d959445b-fe74-44ec-8cca-0394399cff7d}" visible="false">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d4484268-d42a-4b5f-bad0-338a3eb7bd65}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Project Code" languagecode="1033" />
+                        </labels>
+                        <control id="eja_projectcode" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="eja_projectcode" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fbe43c56-532c-477c-9d6c-b165bfe37c4e}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Number Of Days" languagecode="1033" />
+                        </labels>
+                        <control id="eja_numberofdays" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="eja_numberofdays" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{516f4484-eb4e-4913-87a7-c31d4333b595}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="eja_description" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="eja_description" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d250b9a9-4bae-4b4a-b210-a14dad7dbfb2}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Timesheet Id" languagecode="1033" />
+                        </labels>
+                        <control id="eja_timesheetid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="eja_timesheetid" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{58ff4405-5bd3-4745-9946-07ecefcb134e}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{e6b8c122-77bd-4488-ac24-a5bdefa3d64a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{3996b626-73f8-4751-9333-76ec50c1b6f9}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{ae31e1b8-1f82-4605-98da-ff9c02706ab8}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{1ec6bd4f-d1d0-4527-8602-a110921b9060}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{767d3ad1-1bfa-4a03-bf83-51ca7fe8a4b1}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{70771773-5ec6-45e4-96ea-9dca8e01dac6}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{841c9978-1c79-4f0d-bef1-ab18cdacfc49}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

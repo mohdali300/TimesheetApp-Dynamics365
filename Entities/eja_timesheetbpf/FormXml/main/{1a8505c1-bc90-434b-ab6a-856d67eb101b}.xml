@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{1a8505c1-bc90-434b-ab6a-856d67eb101b}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{01bdc3e8-49fc-4312-89b5-75075c9514bd}" name="StageStep3" locklevel="0" expanded="true" visible="false" labelid="{b53fefd9-8b85-4d8e-b1ce-eb290bd256da}">
+          <labels>
+            <label description="Submission" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{55bef4a0-4741-2f78-f6fa-ec33a649bf91}" name="StageStep3_section1" labelid="{e59d5776-bfda-4850-8828-7b9fe6f906fe}">
+                  <labels>
+                    <label description="Submission" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{3994e58b-9a77-46a0-98a3-29bdd6f4586b}" showlabel="true" visible="true" labelid="{339699ae-945c-409f-a0f6-64914a1231d0}">
+                        <labels>
+                          <label description="Submission Date" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_eja_timesheet_eja_timesheetbpf:eja_submissiondate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="eja_submissiondate" relationship="bpf_eja_timesheet_eja_timesheetbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{9496a086-4f31-481c-8452-4064daf2d91b}" name="StageStep7" locklevel="0" expanded="true" visible="false" labelid="{9fe854b6-9e16-4a0c-9d3b-6c1413422b4a}">
+          <labels>
+            <label description="Validation" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{a79ab5ea-d39a-70e0-6f19-10e12e6aa9b8}" name="StageStep7_section1" labelid="{524b38dc-8c09-4296-8d72-367b18e03fc9}">
+                  <labels>
+                    <label description="Validation" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{04d3e791-9d02-4474-a7db-6a3b297e77c2}" showlabel="true" visible="true" labelid="{038c35c0-a6b8-4bba-bad2-66f54c288a21}">
+                        <labels>
+                          <label description="Reported Days" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_eja_timesheet_eja_timesheetbpf:eja_reporteddays" classid="{c6d124ca-7eda-4a60-aea9-7fb8d318b68f}" datafieldname="eja_reporteddays" relationship="bpf_eja_timesheet_eja_timesheetbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{23c10f05-b499-45e1-83ec-980f8fd315cb}" name="StageStep11" locklevel="0" expanded="true" visible="false" labelid="{0fe535dc-f157-4855-a765-9967a13907ec}">
+          <labels>
+            <label description="Closure" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{6b63cff2-6ae6-b477-7e8a-c237ffb22447}" name="StageStep11_section1" labelid="{ea935db4-e53d-4131-8ca6-934a01879052}">
+                  <labels>
+                    <label description="Closure" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{8b313198-48f4-43ae-b9db-33c297e01295}" showlabel="true" visible="true" labelid="{7ba8d224-0acd-4a57-ba34-ea8e5ce48044}">
+                        <labels>
+                          <label description="Approval Date" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_eja_timesheet_eja_timesheetbpf:eja_approvaldate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="eja_approvaldate" relationship="bpf_eja_timesheet_eja_timesheetbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

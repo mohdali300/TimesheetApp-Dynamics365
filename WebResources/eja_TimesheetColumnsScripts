@@ -1,0 +1,63 @@
+function setMonthOnCreate(executionContext) {
+    var formContext = executionContext.getFormContext();
+    
+    if (formContext.ui.getFormType() !== 1) return;
+
+    var today = new Date();
+    var monthNames = ["January","February","March","April","May","June",
+                      "July","August","September","October","November","December"];
+    
+    var monthValue = monthNames[today.getMonth()] + " " + today.getFullYear();
+
+    formContext.getAttribute("eja_month").setValue(monthValue);
+}
+
+function setWorkingDays(executionContext) {
+    var formContext = executionContext.getFormContext();
+
+    if (formContext.ui.getFormType() !== 1) return;
+
+    var today = new Date();
+    var year = today.getFullYear();
+    var month = today.getMonth(); // 0 index
+
+    var totalDays = new Date(year, month + 1, 0).getDate(); // last day of month
+    var workingDays = 0;
+
+    for (var day = 1; day <= totalDays; day++) {
+        var date = new Date(year, month, day);
+        var dayOfWeek = date.getDay(); // 0=Sun, 5=Fri, 6=Sat
+
+        if (dayOfWeek !== 5 && dayOfWeek !== 6) {
+            workingDays++;
+        }
+    }
+
+    formContext.getAttribute("eja_workingdays").setValue(workingDays);
+}
+
+function setSubmissionDueDate(executionContext){
+    var formContext = executionContext.getFormContext();
+    if (formContext.ui.getFormType() !== 1) return;
+
+    var today = new Date();
+    var month = today.getMonth();
+    var year = today.getFullYear();
+
+    var date=new Date(year, month, 21);
+
+    formContext.getAttribute("eja_submissionduedate").setValue(date);
+}
+
+function setApprovalDueDate(executionContext){
+    var formContext = executionContext.getFormContext();
+    if (formContext.ui.getFormType() !== 1) return;
+
+    var today = new Date();
+    var month = today.getMonth();
+    var year = today.getFullYear();
+
+    var date=new Date(year, month, 26);
+
+    formContext.getAttribute("eja_approvalduedate").setValue(date);
+}

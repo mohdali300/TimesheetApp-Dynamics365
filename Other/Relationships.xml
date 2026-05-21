@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="bpf_eja_timesheet_eja_timesheetbpf" />
+  <EntityRelationship Name="business_unit_eja_task" />
+  <EntityRelationship Name="business_unit_eja_timesheet" />
+  <EntityRelationship Name="eja_task_TimesheetId_eja_timesheet" />
+  <EntityRelationship Name="eja_timesheet_ApprovedBy_systemuser" />
+  <EntityRelationship Name="eja_timesheet_RejectedBy_systemuser" />
+  <EntityRelationship Name="eja_timesheet_TimesheetSLAKPI_slakpiinstance" />
+  <EntityRelationship Name="lk_eja_task_createdby" />
+  <EntityRelationship Name="lk_eja_task_modifiedby" />
+  <EntityRelationship Name="lk_eja_timesheet_createdby" />
+  <EntityRelationship Name="lk_eja_timesheet_modifiedby" />
+  <EntityRelationship Name="lk_eja_timesheetbpf_activestageid" />
+  <EntityRelationship Name="lk_eja_timesheetbpf_createdby" />
+  <EntityRelationship Name="lk_eja_timesheetbpf_modifiedby" />
+  <EntityRelationship Name="lk_eja_timesheetbpf_processid" />
+  <EntityRelationship Name="manualsla_eja_timesheet" />
+  <EntityRelationship Name="organization_eja_timesheetbpf" />
+  <EntityRelationship Name="owner_eja_task" />
+  <EntityRelationship Name="owner_eja_timesheet" />
+  <EntityRelationship Name="sla_eja_timesheet" />
+  <EntityRelationship Name="team_eja_task" />
+  <EntityRelationship Name="team_eja_timesheet" />
+  <EntityRelationship Name="user_eja_task" />
+  <EntityRelationship Name="user_eja_timesheet" />
+</EntityRelationships>

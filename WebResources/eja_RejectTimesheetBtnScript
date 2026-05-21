@@ -1,0 +1,50 @@
+function rejectTimesheet(primaryControl) {
+    var formContext = primaryControl;
+
+    var rejectionReasonAttr = formContext.getAttribute("eja_rejectionreason");
+    if (!rejectionReasonAttr || !rejectionReasonAttr.getValue()) {
+        Xrm.Navigation.openAlertDialog({ text: "Please enter a Rejection Reason before rejecting.", title: "Validation" });
+        return;
+    }
+
+    var userContext = Xrm.Utility.getGlobalContext().userSettings;
+    var recordId = formContext.data.entity.getId().replace(/[{}]/g, "");
+
+    var payload = {
+        "statuscode": 786680003,
+        "eja_rejectionreason": rejectionReasonAttr.getValue(),
+        "eja_RejectedBy@odata.bind": "/systemusers(" + userContext.userId.replace(/[{}]/g, "") + ")"
+    };
+
+    formContext.data.save().then(function() {
+        Xrm.WebApi.updateRecord("eja_timesheet", recordId, payload).then(function() {
+
+            // Reassign back to original creator
+            Xrm.WebApi.retrieveRecord("eja_timesheet", recordId, "?$select=_createdby_value").then(function(result) {
+                var createdById = result["_createdby_value"];
+
+                Xrm.WebApi.updateRecord("eja_timesheet", recordId, {
+                    "ownerid@odata.bind": "/systemusers(" + createdById + ")"
+                }).then(function() {
+
+                    formContext.data.process.movePrevious(function(bpfResult) {
+                        formContext.data.refresh(true).then(function() {
+                            Xrm.Navigation.openAlertDialog({ text: "Timesheet Rejected.", title: "Success" });
+                        });
+                    });
+
+                }).catch(function(error) {
+                    Xrm.Navigation.openErrorDialog({ message: "Reassign Error: " + error.message });
+                });
+
+            }).catch(function(error) {
+                Xrm.Navigation.openErrorDialog({ message: "Retrieve Creator Error: " + error.message });
+            });
+
+        }).catch(function(error) {
+            Xrm.Navigation.openErrorDialog({ message: "Rejection Error: " + error.message });
+        });
+    }).catch(function(error) {
+        Xrm.Navigation.openErrorDialog({ message: "Save Error: " + error.message });
+    });
+}

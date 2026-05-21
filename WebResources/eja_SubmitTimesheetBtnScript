@@ -1,0 +1,74 @@
+function submitTimesheet(primaryControl) {
+    var formContext = primaryControl;
+    var timesheetId = formContext.data.entity.getId().replace(/[{}]/g, "");
+
+    // 1. Get all related Tasks and sum #days
+    Xrm.WebApi.retrieveMultipleRecords(
+        "eja_task",
+        "?$select=eja_numberofdays&$filter=eja_TimesheetId/eja_timesheetid eq " + timesheetId
+    ).then(function(result) {
+        var totalDays = 0;
+        result.entities.forEach(function(task) {
+            totalDays += task.eja_numberofdays || 0;
+        });
+
+        // 2. Get working days from form
+        var workingDays = formContext.getAttribute("eja_workingdays").getValue();
+
+        // 3. Validate
+        if (totalDays !== workingDays) {
+            Xrm.Navigation.openAlertDialog({
+                text: "Reported days (" + totalDays + ") do not match working days (" + workingDays + "). Please update your tasks before submitting.",
+                title: "Validation Error"
+            });
+            return;
+        }
+
+        // 4. Set Fields
+        formContext.getAttribute("eja_reporteddays").setValue(totalDays);
+        formContext.getAttribute("statuscode").setValue(786680001); // Under Approval
+        formContext.getAttribute("eja_submissiondate").setValue(new Date());
+
+        // --- THE GOLDEN ORDER OF OPERATIONS STARTS HERE ---
+
+        // 5. SAVE THE FORM FIRST (While the user still owns it)
+        formContext.data.save().then(function() {
+            
+            // 6. MOVE THE BPF SECOND (Native D365 function moves to the next stage safely)
+            formContext.data.process.moveNext(function(bpfResult) {
+                
+                // 7. REASSIGN OWNERSHIP LAST
+                assignToLeaders(timesheetId);
+
+            });
+
+        }).catch(function(error) {
+            Xrm.Navigation.openAlertDialog({ text: "Save Error: " + error.message, title: "Error" });
+        });
+
+    }).catch(function(error) {
+        Xrm.Navigation.openAlertDialog({ text: error.message, title: "Error" });
+    });
+}
+
+// I separated the assignment logic to keep your main function clean and readable
+function assignToLeaders(recordId) {
+    Xrm.WebApi.retrieveMultipleRecords("team", "?$select=teamid&$filter=name eq 'Leaders'")
+    .then(function(teamResult) {
+        if (teamResult.entities.length === 0) {
+            Xrm.Navigation.openAlertDialog({ text: "Leaders team not found.", title: "Error" });
+            return;
+        }
+
+        var teamId = teamResult.entities[0].teamid;
+
+        // Assign record
+        Xrm.WebApi.updateRecord("eja_timesheet", recordId, {
+            "ownerid@odata.bind": "/teams(" + teamId + ")"
+        }).then(function() {
+            Xrm.Navigation.openAlertDialog({ text: "Timesheet submitted successfully.", title: "Success" });
+        }).catch(function(error) {
+            Xrm.Navigation.openAlertDialog({ text: "Assignment Error: " + error.message, title: "Error" });
+        });
+    });
+}

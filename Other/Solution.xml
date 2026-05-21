@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml version="9.2.26043.165" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26043.165" OrganizationSchemaType="Full" CRMServerServiceabilityVersion="9.2.26044.00156">
+  <SolutionManifest>
+    <UniqueName>Timesheet</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="Timesheet" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions />
+    <Version>1.0.0.0</Version>
+    <Managed>0</Managed>
+    <Publisher>
+      <UniqueName>ejada</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="Ejada" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions />
+      <EMailAddress xsi:nil="true"></EMailAddress>
+      <SupportingWebsiteUrl xsi:nil="true"></SupportingWebsiteUrl>
+      <CustomizationPrefix>eja</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>78668</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address>
+          <AddressNumber>1</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+        <Address>
+          <AddressNumber>2</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="1" schemaName="eja_task" behavior="0" />
+      <RootComponent type="1" schemaName="eja_timesheet" behavior="0" />
+      <RootComponent type="1" schemaName="eja_timesheetbpf" behavior="0" />
+      <RootComponent type="1" schemaName="msdyn_slakpi" behavior="1" />
+      <RootComponent type="1" schemaName="slakpiinstance" behavior="1" />
+      <RootComponent type="1" schemaName="systemuser" behavior="1" />
+      <RootComponent type="20" id="{e5f8098f-6449-f111-bec7-6045bddd4930}" behavior="0" />
+      <RootComponent type="29" id="{11345b7a-8d4f-f111-bec7-6045bddd4930}" behavior="0" />
+      <RootComponent type="29" id="{39466667-8c4f-f111-bec7-6045bddd4930}" behavior="0" />
+      <RootComponent type="29" id="{bf626383-cc48-f111-bec7-6045bddd4930}" behavior="0" />
+      <RootComponent type="60" id="{07fc70ca-ee52-f111-bec6-70a8a57c7380}" behavior="0" />
+      <RootComponent type="61" schemaName="eja_ApprovalAndRejectionFieldsScript" behavior="0" />
+      <RootComponent type="61" schemaName="eja_ApproveTimesheetBtnScript" behavior="0" />
+      <RootComponent type="61" schemaName="eja_RejectTimesheetBtnScript" behavior="0" />
+      <RootComponent type="61" schemaName="eja_SubmitTimesheetBtnScript" behavior="0" />
+      <RootComponent type="61" schemaName="eja_TimesheetColumnsScripts" behavior="0" />
+      <RootComponent type="62" schemaName="eja_TimesheetApp" behavior="0" />
+      <RootComponent type="80" schemaName="eja_TimesheetApp" behavior="0" />
+    </RootComponents>
+    <MissingDependencies>
+      <MissingDependency>
+        <Required type="1" schemaName="msdyn_slakpi" displayName="SLA KPI" solution="msdynce_ServiceLevelAgreementExtension (9.0.26042.1003)">
+          <package appName="msdynce_ServiceLevelAgreement" version="9.0.26042.1003">msdynce_ServiceLevelAgreementAnchor (9.0.26042.1003)</package>
+        </Required>
+        <Dependent type="1" schemaName="msdyn_slakpi" displayName="SLA KPI" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="slakpiinstance" displayName="SLAKPIInstance" parentSchemaName="" solution="msdynce_ServicePatch201911 (9.0.26042.1001)" />
+        <Dependent type="1" schemaName="slakpiinstance" displayName="SLAKPIInstance" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="systemuser" displayName="SystemUser" parentSchemaName="" solution="msdyn_QualityEvaluationAgentAnalytics (9.0.26035.1010)" />
+        <Dependent type="1" schemaName="systemuser" displayName="SystemUser" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_/Images/AppModule_Default_Icon.png" displayName="msdyn_/Images/AppModule_Default_Icon.png" solution="AppModuleWebResources (2.5)">
+          <package appName="AppModule Web Resources Package" version="2.5">AppModuleWebResources (2.5)</package>
+        </Required>
+        <Dependent type="80" schemaName="eja_TimesheetApp" displayName="TimesheetApp" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="MscrmControls.SlaTimer.SlaTimerControl" displayName="MscrmControls.SlaTimer.SlaTimerControl" solution="msdynce_ServiceLevelAgreementExtension (9.0.26042.1003)">
+          <package appName="msdynce_ServiceLevelAgreement" version="9.0.26042.1003">msdynce_ServiceLevelAgreementAnchor (9.0.26042.1003)</package>
+        </Required>
+        <Dependent type="60" displayName="Information" parentDisplayName="Timesheet" id="{934f93c6-012d-4938-8f0b-b0b47e10935e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="AppChannel" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.16)" id.uniquename="AppChannel">
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.25">PowerAppsAppFramework_Anchor (1.0.0.25)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=eja_TimesheetApp,settingdefinitionid.uniquename=AppChannel" id.parentappmoduleid.uniquename="eja_TimesheetApp" id.settingdefinitionid.uniquename="AppChannel" />
+      </MissingDependency>
+    </MissingDependencies>
+  </SolutionManifest>
+</ImportExportXml>

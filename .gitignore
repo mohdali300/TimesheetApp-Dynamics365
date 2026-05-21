@@ -1,0 +1,12 @@
+cat > .gitignore << 'EOF'
+# PAC CLI temp files
+*.zip
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+EOF

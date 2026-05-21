@@ -1,0 +1,64 @@
+function approveTimesheet(primaryControl) {
+    var formContext = primaryControl;
+
+    if (!formContext.getAttribute("eja_approvaldate") || !formContext.getAttribute("eja_approvedby")) {
+        Xrm.Navigation.openAlertDialog({ text: "Error: 'Approval Date' or 'Approved By' fields are missing from the form.", title: "Missing Fields" });
+        return;
+    }
+
+    formContext.getAttribute("eja_approvaldate").setValue(new Date());
+
+    var userContext = Xrm.Utility.getGlobalContext().userSettings;
+    var approverLookup = [{
+        id: userContext.userId,
+        name: userContext.userName,
+        entityType: "systemuser"
+    }];
+    formContext.getAttribute("eja_approvedby").setValue(approverLookup);
+
+    formContext.data.save().then(function() {
+        formContext.data.process.moveNext(function(bpfResult) {
+            if (bpfResult === "success" || bpfResult === "crossEntity") {
+                
+                var recordId = formContext.data.entity.getId().replace(/[{}]/g, "");
+                var payload = {
+                    "statecode": 1, 
+                    "statuscode": 2 
+                };
+
+                Xrm.WebApi.updateRecord("eja_timesheet", recordId, payload).then(function() {
+                    formContext.data.refresh();
+                    Xrm.Navigation.openAlertDialog({ text: "Timesheet Approved and Closed.", title: "Success" });
+                }).catch(function(error) {
+                    Xrm.Navigation.openErrorDialog({ message: "Deactivation Error: " + error.message });
+                });
+
+            } else {
+                Xrm.Navigation.openAlertDialog({ text: "Failed to move BPF: " + bpfResult, title: "Warning" });
+            }
+        });
+    }).catch(function(error) {
+        Xrm.Navigation.openErrorDialog({ message: "Save Error: " + error.message });
+    });
+}
+
+function isApprovalDueToday(primaryControl) {
+    if (!primaryControl) return false;
+    var formContext = primaryControl;
+
+    var dueDateAttribute = formContext.getAttribute("eja_approvalduedate");
+
+    if (!dueDateAttribute || dueDateAttribute.getValue() === null) {
+        return false; 
+    }
+
+    var dueDate = dueDateAttribute.getValue();
+    var today = new Date();
+
+    var isSameYear = dueDate.getFullYear() === today.getFullYear();
+    var isSameMonth = dueDate.getMonth() === today.getMonth();
+    var isSameDay = dueDate.getDate() === today.getDate();
+
+    //return true;  
+    return (isSameYear && isSameMonth && isSameDay);
+}

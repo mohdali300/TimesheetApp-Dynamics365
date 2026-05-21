@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{bf626383-cc48-f111-bec7-6045bddd4930}" Name="Timesheet BPF" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/TimesheetBPF-BF626383-CC48-F111-BEC7-6045BDDD4930.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>4</Category>
+  <Mode>0</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>1</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <processorder>100</processorder>
+  <RunAs>1</RunAs>
+  <UniqueName>eja_timesheetbpf</UniqueName>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>1</ProcessTriggerScope>
+  <ModernFlowType>0</ModernFlowType>
+  <PrimaryEntity>eja_Timesheet</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1033" description="Timesheet BPF" />
+  </LocalizedNames>
+  <labels>
+    <steplabels id="{01bdc3e8-49fc-4312-89b5-75075c9514bd}">
+      <label languagecode="1033" description="Submission" />
+    </steplabels>
+    <steplabels id="{3994e58b-9a77-46a0-98a3-29bdd6f4586b}">
+      <label languagecode="1033" description="Submission Date" />
+    </steplabels>
+    <steplabels id="{9496a086-4f31-481c-8452-4064daf2d91b}">
+      <label languagecode="1033" description="Validation" />
+    </steplabels>
+    <steplabels id="{04d3e791-9d02-4474-a7db-6a3b297e77c2}">
+      <label languagecode="1033" description="Reported Days" />
+    </steplabels>
+    <steplabels id="{23c10f05-b499-45e1-83ec-980f8fd315cb}">
+      <label languagecode="1033" description="Closure" />
+    </steplabels>
+    <steplabels id="{8b313198-48f4-43ae-b9db-33c297e01295}">
+      <label languagecode="1033" description="Approval Date" />
+    </steplabels>
+  </labels>
+</Workflow>

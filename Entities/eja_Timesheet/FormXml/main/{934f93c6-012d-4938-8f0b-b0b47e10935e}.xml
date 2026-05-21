@@ -1,0 +1,406 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{934f93c6-012d-4938-8f0b-b0b47e10935e}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{9001943d-53e7-484a-8f49-a121eeb83c71}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{5d2593f9-30e2-4397-940d-02cc7d5aff3a}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{b729d74f-5206-4e38-a253-9517fe825b2e}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="eja_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="eja_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7b5e743d-7d5f-4be6-b0eb-c0e8b43b91a9}" visible="false">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b18a8341-10d8-4ece-a029-8226f3e799da}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Reported Days" languagecode="1033" />
+                        </labels>
+                        <control id="eja_reporteddays" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="eja_reporteddays" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{232af880-aedb-4642-9b71-8b170a330c7f}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Submission Date" languagecode="1033" />
+                        </labels>
+                        <control id="eja_submissiondate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="eja_submissiondate" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{581cbd69-b6a4-4954-9b0a-f6eb5ad5c3e7}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Status Reason" languagecode="1033" />
+                        </labels>
+                        <control id="statuscode" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="statuscode" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6006d721-f910-463a-a04e-95e3f402de95}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Month" languagecode="1033" />
+                        </labels>
+                        <control id="eja_month" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="eja_month" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a5067e88-15be-4294-9fab-5cff7f420816}" locklevel="0" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="Month" languagecode="1033" />
+                        </labels>
+                        <control id="eja_month" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="eja_month" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3e55b7cb-7d0d-464d-899d-b5de5f716710}" locklevel="0" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="Month" languagecode="1033" />
+                        </labels>
+                        <control id="eja_month" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="eja_month" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1f89ea91-3702-43bd-857a-ba22e0fe5cb6}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Working Days" languagecode="1033" />
+                        </labels>
+                        <control id="eja_workingdays" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="eja_workingdays" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a44d0c37-8ac7-4d77-b12e-aa5754f50d08}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Submission Due Date" languagecode="1033" />
+                        </labels>
+                        <control id="eja_submissionduedate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="eja_submissionduedate" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d2b087a0-9a13-48d6-82ff-759250742a09}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Approval Due Date" languagecode="1033" />
+                        </labels>
+                        <control id="eja_approvalduedate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="eja_approvalduedate" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{65ffe877-5b58-42e5-b11b-d2abfe0b3fa9}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Approval Date" languagecode="1033" />
+                        </labels>
+                        <control id="eja_approvaldate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="eja_approvaldate" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a9a95d55-20e5-474d-8105-660a319af928}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Approved By" languagecode="1033" />
+                        </labels>
+                        <control id="eja_approvedby" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="eja_approvedby" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{10fe8bdd-8cb2-431f-8f07-681f3b700812}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Rejected By" languagecode="1033" />
+                        </labels>
+                        <control id="eja_rejectedby" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="eja_rejectedby" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{df37b0b2-a9ca-48cb-882d-2d919aad7e72}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Rejection Reason" languagecode="1033" />
+                        </labels>
+                        <control id="eja_rejectionreason" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="eja_rejectionreason" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e18a5c17-39aa-4332-b853-fe35a7cf5718}" locklevel="0" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="Created By" languagecode="1033" />
+                        </labels>
+                        <control id="createdby" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="createdby" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c6ce2d6e-981c-05a3-20a1-69ceb3c9b64e}" showlabel="false" colspan="1" auto="false" rowspan="4">
+                        <labels>
+                          <label description="SLA Timer" languagecode="1033" />
+                        </labels>
+                        <control id="SLA_Timer" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" indicationOfSubgrid="true" uniqueid="{8e7875c6-79bc-259a-8a92-e619ee22c5dd}">
+                          <parameters>
+                            <ViewId>{0696602A-B187-4BAF-8C12-3395AC7FD454}</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>eja_timesheet_SLAKPIInstances</RelationshipName>
+                            <TargetEntityType>slakpiinstance</TargetEntityType>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <ViewIds>{0696602A-B187-4BAF-8C12-3395AC7FD454}</ViewIds>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>All</ChartGridMode>
+                            <IsUserChart>false</IsUserChart>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <RecordsPerPage>2</RecordsPerPage>
+                            <HeaderColorCode>#F3F3F3</HeaderColorCode>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row>
+                      <cell locklevel="0" id="{276d8f3f-e24e-4f79-8d61-0870524796ec}" rowspan="4" colspan="1" auto="false">
+                        <labels>
+                          <label description="Related Tasks" languagecode="1033" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="Subgrid_new_1" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableChartPicker>false</EnableChartPicker>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RelationshipName>eja_task_TimesheetId_eja_timesheet</RelationshipName>
+                            <TargetEntityType>eja_task</TargetEntityType>
+                            <ViewId>{56FC1D92-DC3A-4A64-A650-FC763060CADB}</ViewId>
+                            <ViewIds>{56FC1D92-DC3A-4A64-A650-FC763060CADB}</ViewIds>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+                <section name="null_section_3" id="e5e70b01-f615-40af-8739-4160933d8904" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="SLA" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{bd8d0ac7-77ad-4cda-8e48-775fa022a30f}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{52dfaa38-b485-4971-8eec-52e0a06e7d18}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Timesheet SLA KPI" languagecode="1033" />
+                        </labels>
+                        <control id="eja_timesheetslakpi" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="eja_timesheetslakpi" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{dbdaa6c9-2265-4773-bbb3-39b68020bcf3}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{2f167749-1837-407f-87c4-3a1999af6a95}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{30ae7491-9439-49eb-b9e6-a753020a6b6a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{94dfb828-9917-437e-9a44-6fce048d1139}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{3bc01ca6-a33d-4830-9c0e-3f9bae4d48f1}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{4bd36395-9928-4520-bf00-a91333c09d6b}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{2c8b9c0a-27ad-4d87-835e-c3ed41dbffc0}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{6e0f37f1-3b96-4a20-8421-cd381a18768c}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <formLibraries>
+        <Library name="eja_TimesheetColumnsScripts" libraryUniqueId="{21de43a8-d527-4d72-9ece-a8ee5d1ea42d}" />
+        <Library name="eja_ApprovalAndRejectionFieldsScript" libraryUniqueId="{3c18552e-005e-46df-b84a-fc9487c2bee3}" />
+      </formLibraries>
+      <events>
+        <event name="onload" application="false" active="false">
+          <Handlers>
+            <Handler functionName="setMonthOnCreate" libraryName="eja_TimesheetColumnsScripts" handlerUniqueId="{02420a8c-3848-4951-8ff6-671709cbb35f}" enabled="true" parameters="" passExecutionContext="true" />
+            <Handler functionName="setWorkingDays" libraryName="eja_TimesheetColumnsScripts" handlerUniqueId="{6697a53d-f7a8-43ef-8049-e019d535fd41}" enabled="true" parameters="" passExecutionContext="true" />
+            <Handler functionName="setSubmissionDueDate" libraryName="eja_TimesheetColumnsScripts" handlerUniqueId="{fd066321-2ea7-48d4-8524-4bb3e346f443}" enabled="true" parameters="" passExecutionContext="true" />
+            <Handler functionName="setApprovalDueDate" libraryName="eja_TimesheetColumnsScripts" handlerUniqueId="{984fe7eb-d6ab-4321-9c8e-c7cd7b4e91b3}" enabled="true" parameters="" passExecutionContext="true" />
+            <Handler functionName="manageApprovalFieldVisibility" libraryName="eja_ApprovalAndRejectionFieldsScript" handlerUniqueId="{328dba61-fb0a-4c2b-aefd-509a726d436d}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+        <event name="onchange" application="false" active="false" attribute="eja_approvalduedate">
+          <Handlers>
+            <Handler functionName="manageApprovalFieldVisibility" libraryName="eja_ApprovalAndRejectionFieldsScript" handlerUniqueId="{91b8f11b-b35c-4cd4-90c4-6cd7f86fdc27}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+        <event name="onchange" application="false" active="false" attribute="statuscode">
+          <Handlers>
+            <Handler functionName="manageApprovalFieldVisibility" libraryName="eja_ApprovalAndRejectionFieldsScript" handlerUniqueId="{754c1cfb-17b5-4500-990f-fd5a6c8fae66}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+      </events>
+      <Navigation>
+        <NavBar />
+        <NavBarAreas>
+          <NavBarArea Id="Info">
+            <Titles>
+              <Title LCID="1033" Text="Common" />
+            </Titles>
+          </NavBarArea>
+          <NavBarArea Id="Sales">
+            <Titles>
+              <Title LCID="1033" Text="Sales" />
+            </Titles>
+          </NavBarArea>
+          <NavBarArea Id="Service">
+            <Titles>
+              <Title LCID="1033" Text="Service" />
+            </Titles>
+          </NavBarArea>
+          <NavBarArea Id="Marketing">
+            <Titles>
+              <Title LCID="1033" Text="Marketing" />
+            </Titles>
+          </NavBarArea>
+          <NavBarArea Id="ProcessCenter">
+            <Titles>
+              <Title LCID="1033" Text="Process Sessions" />
+            </Titles>
+          </NavBarArea>
+        </NavBarAreas>
+      </Navigation>
+      <controlDescriptions>
+        <controlDescription forControl="{8e7875c6-79bc-259a-8a92-e619ee22c5dd}">
+          <customControl id="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+            <parameters>
+              <ViewId>{0696602A-B187-4BAF-8C12-3395AC7FD454}</ViewId>
+              <IsUserView>false</IsUserView>
+              <RelationshipName>eja_timesheet_SLAKPIInstances</RelationshipName>
+              <TargetEntityType>slakpiinstance</TargetEntityType>
+              <AutoExpand>Fixed</AutoExpand>
+              <EnableQuickFind>false</EnableQuickFind>
+              <EnableViewPicker>false</EnableViewPicker>
+              <ViewIds>{8C003E75-EBCE-4155-A920-3270DFDC5667}</ViewIds>
+              <EnableJumpBar>false</EnableJumpBar>
+              <ChartGridMode>All</ChartGridMode>
+              <VisualizationId />
+              <IsUserChart>false</IsUserChart>
+              <EnableChartPicker>true</EnableChartPicker>
+              <RecordsPerPage>2</RecordsPerPage>
+              <HeaderColorCode>#F3F3F3</HeaderColorCode>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="MscrmControls.SlaTimer.SlaTimerControl">
+            <parameters>
+              <data-set name="dataSetGrid_1">
+                <ViewId>{0696602A-B187-4BAF-8C12-3395AC7FD454}</ViewId>
+                <IsUserView>false</IsUserView>
+                <RelationshipName>eja_timesheet_SLAKPIInstances</RelationshipName>
+                <TargetEntityType>slakpiinstance</TargetEntityType>
+                <EnableViewPicker>false</EnableViewPicker>
+                <FilteredViewIds>{8C003E75-EBCE-4155-A920-3270DFDC5667}</FilteredViewIds>
+              </data-set>
+              <Update_Frequency static="true" type="Enum">1800</Update_Frequency>
+              <EnableNegativeTimer static="true" type="Enum">0</EnableNegativeTimer>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="MscrmControls.SlaTimer.SlaTimerControl">
+            <parameters>
+              <data-set name="dataSetGrid_1">
+                <ViewId>{0696602A-B187-4BAF-8C12-3395AC7FD454}</ViewId>
+                <IsUserView>false</IsUserView>
+                <RelationshipName>eja_timesheet_SLAKPIInstances</RelationshipName>
+                <TargetEntityType>slakpiinstance</TargetEntityType>
+                <EnableViewPicker>false</EnableViewPicker>
+                <FilteredViewIds>{8C003E75-EBCE-4155-A920-3270DFDC5667}</FilteredViewIds>
+              </data-set>
+              <Update_Frequency static="true" type="Enum">1800</Update_Frequency>
+              <EnableNegativeTimer static="true" type="Enum">0</EnableNegativeTimer>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="MscrmControls.SlaTimer.SlaTimerControl">
+            <parameters>
+              <data-set name="dataSetGrid_1">
+                <ViewId>{0696602A-B187-4BAF-8C12-3395AC7FD454}</ViewId>
+                <IsUserView>false</IsUserView>
+                <RelationshipName>eja_timesheet_SLAKPIInstances</RelationshipName>
+                <TargetEntityType>slakpiinstance</TargetEntityType>
+                <EnableViewPicker>false</EnableViewPicker>
+                <FilteredViewIds>{8C003E75-EBCE-4155-A920-3270DFDC5667}</FilteredViewIds>
+              </data-set>
+              <Update_Frequency static="true" type="Enum">1800</Update_Frequency>
+              <EnableNegativeTimer static="true" type="Enum">0</EnableNegativeTimer>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>
